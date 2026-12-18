@@ -127,7 +127,7 @@ Dans le jeu, abonne-toi à ta playlist de séance via ton gestionnaire de playli
 
 ### 5. Générer ton prompt avec le configurateur
 
-Ouvre le **[configurateur](configurateur/index.html)** (ou sa version en ligne sur GitHub Pages). Il est disponible en français, anglais, espagnol, italien, allemand et portugais.
+Ouvre le **[configurateur](configurateur/index.html)** ([version en ligne](https://tekkharibo.github.io/beat-saber-workout-playlist/configurateur/)). Il est disponible en français, anglais, espagnol, italien, allemand et portugais.
 
 Réponds aux questions : identifiants, styles aimés et à éviter (à cocher ou en texte libre), artistes, **niveau de travail** et **niveau objectif**, nombre de séances par map, nombre d'objectifs, durée de séance, horaires de passage et options. Tout reste dans ton navigateur, rien n'est envoyé nulle part.
 
@@ -354,3 +354,7 @@ Le plus simple : repasser par le [configurateur](configurateur/index.html), qui 
 - [BeatLeader](https://beatleader.com) pour les scores, les essais et les replays.
 - [BeatSaver](https://beatsaver.com) pour les maps et les playlists.
 - Les mappers de la communauté, sans qui rien de tout ça n'existerait.
+
+## Licence
+
+[MIT](LICENSE)

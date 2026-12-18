@@ -127,7 +127,7 @@ In game, subscribe to your workout playlist through your playlist manager so it 
 
 ### 5. Generate your prompt with the configurator
 
-Open the **[configurator](configurateur/index.html)** (or its online version on GitHub Pages). It's available in English, French, Spanish, Italian, German and Portuguese.
+Open the **[configurator](configurateur/index.html)** ([online version](https://tekkharibo.github.io/beat-saber-workout-playlist/configurateur/)). It's available in English, French, Spanish, Italian, German and Portuguese.
 
 Answer the questions: IDs, loved and avoided styles (tick boxes or free text), artists, **work level** and **goal level**, sessions per map, number of goals, session length, check times and options. Everything stays in your browser, nothing is sent anywhere.
 
@@ -354,3 +354,7 @@ The easiest way: go back to the [configurator](configurateur/index.html), which 
 - [BeatLeader](https://beatleader.com) for scores, attempts and replays.
 - [BeatSaver](https://beatsaver.com) for maps and playlists.
 - The community mappers, without whom none of this would exist.
+
+## License
+
+[MIT](LICENSE)
