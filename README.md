@@ -4,6 +4,8 @@
 
 A Beat Saber playlist **automatically regenerated after every workout session**, based on your real results on BeatLeader.
 
+**👉 [Open the configurator](https://tekkharibo.github.io/beat-saber-workout-playlist/configurateur/)** — answer a few questions, get your ready-to-use prompt.
+
 A Claude agent reads your attempts (cleared and failed), applies simple rules (session counter, moving a map up to a goal level once it's full-comboed, rotation, music discovery), then updates a BeatSaver playlist synced into the game. You also get a short session report on your phone.
 
 > No server, no developer account: just Claude, a scheduled task and your browser.

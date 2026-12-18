@@ -4,6 +4,8 @@
 
 Une playlist Beat Saber **régénérée automatiquement après chaque séance de sport**, à partir de tes vrais résultats sur BeatLeader.
 
+**👉 [Ouvrir le configurateur](https://tekkharibo.github.io/beat-saber-workout-playlist/configurateur/)** — réponds à quelques questions, récupère ton prompt prêt à l'emploi.
+
 Un agent Claude lit tes essais (réussis comme ratés), applique des règles simples (compteur de séances, passage à un niveau objectif quand une map est en full combo, rotation, découverte musicale), puis met à jour une playlist BeatSaver synchronisée dans le jeu. Tu reçois en plus un petit bilan de ta séance sur ton téléphone.
 
 > Pas de serveur, pas de compte développeur : juste Claude, une tâche programmée et ton navigateur.
