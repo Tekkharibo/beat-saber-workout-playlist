@@ -107,7 +107,7 @@ Quelques résultats après trois semaines d'utilisation, sur un joueur qui trava
 
 Sur [beatsaver.com](https://beatsaver.com), connecte-toi et crée **une seule** playlist, vide : ce sera ta playlist de séance. Note son **identifiant**, c'est le nombre à la fin de son adresse (`beatsaver.com/playlists/1234567`).
 
-Crée aussi, à la main, les deux listes que tu pourras modifier toi-même (voir [les règles](#les-règles-de-la-playlist)) : **Exclues** et **Favorites**, en privé. Note leurs identifiants. BeatSaver exige une **image de couverture** et une **vérification anti-robot** à la création : c'est pour ça que la tâche ne peut pas les créer elle-même.
+Crée aussi, à la main, les deux listes que tu pourras modifier toi-même (voir [les règles](#les-règles-de-la-playlist)) : **Exclues** et **Favorites**, en privé. Note leurs identifiants : tu les saisiras dans le configurateur (champs optionnels ; si un identifiant renseigné est introuvable, la tâche s'arrête et te prévient au lieu de l'ignorer). BeatSaver exige une **image de couverture** et une **vérification anti-robot** à la création : c'est pour ça que la tâche ne peut pas les créer elle-même.
 
 ![Création de la playlist sur BeatSaver](images/beatsaver-creation.png)
 

@@ -107,7 +107,7 @@ Some results after three weeks, for a player working in Hard and aiming for Expe
 
 On [beatsaver.com](https://beatsaver.com), sign in and create **one** empty playlist: your workout playlist. Note its **ID**, the number at the end of its address (`beatsaver.com/playlists/1234567`).
 
-Also create, by hand, the two lists you can edit yourself (see [the rules](#playlist-rules)): **Excluded** and **Favourites**, as private playlists. Note their IDs. BeatSaver requires a **cover image** and an **anti-bot check** when creating a playlist, which is why the task can't create them itself.
+Also create, by hand, the two lists you can edit yourself (see [the rules](#playlist-rules)): **Excluded** and **Favourites**, as private playlists. Note their IDs: you will enter them in the configurator (optional fields; if one is entered but can't be found, the task stops and tells you instead of ignoring it). BeatSaver requires a **cover image** and an **anti-bot check** when creating a playlist, which is why the task can't create them itself.
 
 ![Creating the playlist on BeatSaver](images/beatsaver-creation.png)
 
