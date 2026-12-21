@@ -107,7 +107,7 @@ Quelques résultats après trois semaines d'utilisation, sur un joueur qui trava
 
 Sur [beatsaver.com](https://beatsaver.com), connecte-toi et crée **une seule** playlist, vide : ce sera ta playlist de séance. Note son **identifiant**, c'est le nombre à la fin de son adresse (`beatsaver.com/playlists/1234567`).
 
-Les deux listes que tu pourras modifier toi-même (**Exclues** et **Favorites**, voir [les règles](#les-règles-de-la-playlist)) sont **créées automatiquement** par la tâche à son premier passage.
+Crée aussi, à la main, les deux listes que tu pourras modifier toi-même (voir [les règles](#les-règles-de-la-playlist)) : **Exclues** et **Favorites**, en privé. Note leurs identifiants. BeatSaver exige une **image de couverture** et une **vérification anti-robot** à la création : c'est pour ça que la tâche ne peut pas les créer elle-même.
 
 ![Création de la playlist sur BeatSaver](images/beatsaver-creation.png)
 
@@ -141,7 +141,7 @@ Ensuite, dans Claude, écris la phrase que le configurateur te propose, par exem
 
 ### 6. Premier lancement
 
-Lance la tâche à la main une première fois depuis la liste de tes tâches programmées. Elle crée tes listes Exclues et Favorites, puis génère ta première playlist.
+Lance la tâche à la main une première fois depuis la liste de tes tâches programmées. Elle génère ta première playlist.
 
 ---
 
@@ -180,9 +180,10 @@ Tu peux combiner comme tu veux : Normal → Hard, Hard → Expert, Normal → Ex
   ┌─ FC au niveau de travail ? ── oui ──▶ passe au niveau objectif 🎯 (si une place est libre)
   │                                          │
   │                                          ├─ FC au niveau objectif ──▶ sortie ✅
-  │                                          ├─ jamais terminée ────────▶ sortie
-  │                                          └─ trop d'erreurs ×2 ──────▶ sortie
+  │                                          ├─ jamais terminée ────────▶ sortie définitive
+  │                                          └─ trop d'erreurs ×2 ──────▶ sortie définitive
   │
+  ├─ jamais terminée / trop d'erreurs ×2 ──▶ mise en pause (3 semaines)
   └─ 5/5 sans FC ──▶ mise en pause (peut revenir après 3 semaines)
 ```
 
@@ -191,13 +192,14 @@ Tu peux combiner comme tu veux : Normal → Hard, Hard → Expert, Normal → Ex
 1. **Compteur de séances** (5 par défaut) : il n'avance que si la map a vraiment été jouée pendant une séance de sport.
 2. **Full combo au niveau de travail** : la map passe au niveau objectif, dans la limite du **nombre d'objectifs simultanés** (2 par défaut). Sinon, elle sort.
 3. **Full combo au niveau objectif** : objectif atteint, la map sort.
-4. **Porte de sortie des objectifs** : un objectif ne redescend jamais au niveau de travail, puisqu'il y est déjà en full combo.
-   - Jamais terminé pendant une séance : il sort tout de suite.
-   - Terminé avec trop d'erreurs : il prend un ⚠️, puis sort si ça se reproduit à la séance suivante.
+4. **Porte de sortie**, pour toutes les maps (sauf la découverte et les favorites) :
+   - Jamais terminée pendant une séance : elle sort tout de suite.
+   - Terminée avec trop d'erreurs : elle prend un ⚠️, puis sort si ça se reproduit à la séance suivante.
    - **Seuil d'erreurs** = 2,5 % des notes de la map (minimum 15). Une map dense a donc droit à plus d'erreurs qu'une map légère.
+   - Une map au niveau de travail sortie ainsi est mise en pause (elle peut revenir après 3 semaines). Un objectif sorti ainsi ne revient jamais : il ne redescend pas au niveau de travail, puisqu'il y est déjà en full combo.
 5. **Durée de vie** : à la fin de son compteur sans full combo, la map est mise en pause, et peut revenir après 3 semaines sans y avoir joué.
 6. **Favorites ♥** : elles restent dans la playlist, sans compteur, jusqu'au full combo.
-7. **Exclues 🚫** : elles ne sont jamais ajoutées.
+7. **Exclues 🚫** : elles ne sont jamais ajoutées, et sont retirées si elles sont déjà dans la playlist.
 8. **Ranked ⭐** (option) : une map ranked BeatLeader par séance, proche de ton niveau en étoiles, pour gagner des points de performance (pp).
 9. **Découverte 🎧** (option) : une map hors de tes styles habituels (J-pop, electro swing, latino, rock…), avec un genre différent à chaque fois. Elle est remplacée à chaque mise à jour, full combo ou pas.
 
@@ -326,7 +328,7 @@ Le plus simple : repasser par le [configurateur](configurateur/index.html), qui 
 | Temps de menu par map | 40 s |
 | Horaires de passage | 14 h 37 et 21 h 37 |
 | Détection de séance | 6 maps en 2 h, puis 45 min de calme |
-| Seuil d'erreurs des objectifs | 2,5 % des notes, minimum 15 |
+| Seuil d'erreurs | 2,5 % des notes, minimum 15 |
 | Découverte, map ranked, bilan, objectifs au milieu | activés |
 
 **Lancement manuel (« bouton »)** : lance la tâche à la main depuis la liste de tes tâches programmées. En dehors des horaires prévus, elle régénère la playlist même sans séance détectée.

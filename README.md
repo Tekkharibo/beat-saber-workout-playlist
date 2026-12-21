@@ -107,7 +107,7 @@ Some results after three weeks, for a player working in Hard and aiming for Expe
 
 On [beatsaver.com](https://beatsaver.com), sign in and create **one** empty playlist: your workout playlist. Note its **ID**, the number at the end of its address (`beatsaver.com/playlists/1234567`).
 
-The two lists you can edit yourself (**Excluded** and **Favourites**, see [the rules](#playlist-rules)) are **created automatically** by the task on its first run.
+Also create, by hand, the two lists you can edit yourself (see [the rules](#playlist-rules)): **Excluded** and **Favourites**, as private playlists. Note their IDs. BeatSaver requires a **cover image** and an **anti-bot check** when creating a playlist, which is why the task can't create them itself.
 
 ![Creating the playlist on BeatSaver](images/beatsaver-creation.png)
 
@@ -141,7 +141,7 @@ Then, in Claude, type the sentence the configurator suggests, for example *"Crea
 
 ### 6. First run
 
-Run the task once by hand from your scheduled tasks list. It creates your Excluded and Favourites lists, then builds your first playlist.
+Run the task once by hand from your scheduled tasks list. It builds your first playlist.
 
 ---
 
@@ -180,9 +180,10 @@ Combine them as you like: Normal → Hard, Hard → Expert, Normal → Expert…
   ┌─ FC at work level? ── yes ──▶ moves to goal level 🎯 (if a slot is free)
   │                                    │
   │                                    ├─ FC at goal level ──────▶ removed ✅
-  │                                    ├─ never cleared ─────────▶ removed
-  │                                    └─ too many mistakes ×2 ──▶ removed
+  │                                    ├─ never cleared ─────────▶ removed for good
+  │                                    └─ too many mistakes ×2 ──▶ removed for good
   │
+  ├─ never cleared / too many mistakes ×2 ──▶ paused (3 weeks)
   └─ 5/5 without FC ──▶ paused (may come back after 3 weeks)
 ```
 
@@ -191,13 +192,14 @@ Combine them as you like: Normal → Hard, Hard → Expert, Normal → Expert…
 1. **Session counter** (5 by default): it only goes up if the map was actually played in a workout session.
 2. **Full combo at work level**: the map moves to goal level, within the **number of simultaneous goals** (2 by default). Otherwise it leaves.
 3. **Full combo at goal level**: goal reached, the map leaves.
-4. **Goal exit rule**: a goal never goes back down, since it's already full-comboed at work level.
+4. **Exit rule**, for every map (except the discovery and favourites):
    - Never cleared during a session: it leaves right away.
    - Cleared with too many mistakes: it gets a ⚠️, and leaves if it happens again next session.
    - **Mistake threshold** = 2.5% of the map's notes (minimum 15). A dense map is allowed more mistakes than a light one.
+   - A work-level map removed this way is paused (it may come back after 3 weeks). A goal removed this way never comes back: it doesn't go back down to work level, since it's already full-comboed there.
 5. **Lifetime**: at the end of its counter without a full combo, the map is paused, and may come back after 3 weeks without being played.
 6. **Favourites ♥**: they stay in the playlist, with no counter, until full combo.
-7. **Excluded 🚫**: never added.
+7. **Excluded 🚫**: never added, and removed if already in the playlist.
 8. **Ranked ⭐** (option): one BeatLeader ranked map per session, close to your level in stars, to earn performance points (pp).
 9. **Discovery 🎧** (option): a map outside your usual styles (J-pop, electro swing, latin, rock…), with a different genre each time. Replaced at every update, full combo or not.
 
